@@ -96,6 +96,23 @@ RA=7.2KΩ, RB= 3.6KΩ
  **GRAPH:**
 <img width="1600" height="1172" alt="WhatsApp Image 2026-09-13 at 9 40 40 PM" src="https://github.com/user-attachments/assets/094e6406-66cd-4e55-88da-e24126cd1d63" />
 
+**ASTABLE MULTIVIBRATOR:*
+
+**CIRCUIT DIAGRAM**
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/faa24406-59ad-42db-af63-5da7fa9e9ca8" />
+
+  **MODEL GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e51fc58e-5c23-42c6-95b2-bd8d487110cc" />
+
+
+  **TABULATION:**
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/75dc2f29-d429-4077-9ff7-2e90d166b990" />
+
+
+ **GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a49f9253-5edf-4dd3-aa56-d6545f371e93" />
 
 
 **RESULT:**
