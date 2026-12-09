@@ -75,15 +75,26 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
 
+ **PIN DIAGRAM:**
+<img width="1599" height="727" alt="WhatsApp Image 2026-09-13 at 9 41 28 PM" src="https://github.com/user-attachments/assets/15b2632e-3e7b-4078-abc6-f35399aa73b6" />
+
+
+**MONOSTABLE MULTIVIBRATOR:**
+
   **CIRCUIT DIAGRAM**
+<img width="1490" height="1045" alt="WhatsApp Image 2026-09-13 at 9 38 56 PM" src="https://github.com/user-attachments/assets/94cb6d7c-85c1-4cf6-9ba3-33df6c0fa2b4" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1342" alt="WhatsApp Image 2026-09-13 at 9 40 02 PM" src="https://github.com/user-attachments/assets/1519f977-f377-48f1-8ca5-29018431ba29" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="1182" alt="WhatsApp Image 2026-09-13 at 9 39 34 PM" src="https://github.com/user-attachments/assets/ac8e4dec-a80f-4b40-872e-b035489e0c2e" />
 
+
+ **GRAPH:**
+<img width="1600" height="1172" alt="WhatsApp Image 2026-09-13 at 9 40 40 PM" src="https://github.com/user-attachments/assets/094e6406-66cd-4e55-88da-e24126cd1d63" />
 
 
 
